@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Conffettis Doces — Bolos, doces e chocolates para eventos</title>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Nunito+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f8f3fc;--surface:#fff;--ink:#2b1b3d;--muted:#65567a;--accent:#d92a86;--accent-ink:#fff;--teal:#1fb5a8;--sun:#ffc83d;--line:#e4d8f0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1d1229;--surface:#2a1b3b;--ink:#f6eefc;--muted:#c3b3d6;--accent:#ff5fae;--accent-ink:#2b1b3d;--line:#46325c;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1d1229;--surface:#2a1b3b;--ink:#f6eefc;--muted:#c3b3d6;--accent:#ff5fae;--accent-ink:#2b1b3d;--line:#46325c;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.65 "Nunito Sans",system-ui,sans-serif}
+.wrap{max-width:980px;margin:0 auto;padding:0 1.25rem}
+h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.1;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+header{display:flex;justify-content:space-between;align-items:center;padding:1.2rem 0}
+.logo{font-family:"Young Serif",Georgia,serif;font-size:1.35rem;text-decoration:none}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);padding:.8rem 1.4rem;border-radius:999px;font-weight:800;text-decoration:none}
+.btn.small{padding:.5rem 1.05rem;font-size:.95rem}
+.hero{position:relative;padding:3rem 0 3.5rem;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at 8% 20%,var(--sun) 0 7px,transparent 8px),radial-gradient(circle at 22% 78%,var(--teal) 0 6px,transparent 7px),radial-gradient(circle at 46% 12%,var(--accent) 0 5px,transparent 6px),radial-gradient(circle at 70% 85%,var(--sun) 0 8px,transparent 9px),radial-gradient(circle at 88% 24%,var(--teal) 0 7px,transparent 8px),radial-gradient(circle at 94% 68%,var(--accent) 0 6px,transparent 7px)}
+.hero .in{position:relative;max-width:640px}
+.hero h1{font-size:clamp(2.6rem,9vw,5rem);margin-bottom:1rem}
+.hero p{color:var(--muted);font-size:1.2rem;max-width:38ch;margin:0 0 1.6rem}
+section{padding:2.4rem 0}
+section h2{font-size:clamp(1.9rem,5vw,2.6rem);margin-bottom:.4rem}
+.sub{color:var(--muted);margin:0 0 1.6rem}
+.gal{display:grid;gap:.9rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.gal figure{margin:0;background:var(--surface);border:2px solid var(--line);border-radius:22px;overflow:hidden}
+.gal img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+.gal figcaption{padding:.7rem 1rem;color:var(--muted);font-size:.95rem}
+.steps{margin:0;padding-left:1.3rem;display:grid;gap:.6rem;max-width:56ch}
+.cta{background:var(--surface);border:2px solid var(--line);border-radius:28px;padding:2rem;text-align:center}
+.cta p{margin:.6rem auto 1.3rem;color:var(--muted);max-width:42ch}
+footer{margin-top:2rem;padding:1.6rem 0 2.4rem;border-top:2px solid var(--line);color:var(--muted);font-size:.95rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a class="logo" href="#">Conffettis Doces</a>
+  <a class="btn small" data-cta href="https://www.instagram.com/conffettis_doces/" target="_blank" rel="noopener">Encomendar</a>
+</header>
+<main>
+<div class="hero"><div class="in">
+  <h1>Doces que fazem o seu evento brilhar.</h1>
+  <p>Bolos, doces e chocolates feitos para celebrar. Conte com a Conffettis para deixar a sua festa ainda mais gostosa.</p>
+  <a class="btn" data-cta href="https://www.instagram.com/conffettis_doces/" target="_blank" rel="noopener">Pedir no WhatsApp</a>
+</div></div>
+
+<section id="trabalhos">
+  <h2>Nossos trabalhos</h2>
+  <p class="sub">Cada festa tem tema, cores e sabores escolhidos com você.</p>
+  <div class="gal">
+    <figure><img src="fotos/1.jpg" alt="Lembrancinhas de batizado em verde e branco" loading="lazy"><figcaption>Lembrancinhas de batizado</figcaption></figure>
+    <figure><img src="fotos/2.jpg" alt="Torre de doces decorada com flores para aniversário de 15 anos" loading="lazy"><figcaption>Torre de doces para os 15 anos</figcaption></figure>
+    <figure><img src="fotos/3.jpg" alt="Mini bolos e pirulitos com tema sol para aniversário de um ano" loading="lazy"><figcaption>Doces para o primeiro aninho</figcaption></figure>
+    <figure><img src="fotos/4.jpg" alt="Torre de marshmallow com personagens para festa infantil" loading="lazy"><figcaption>Torre de doces infantil</figcaption></figure>
+  </div>
+</section>
+
+<section id="encomendas">
+  <h2>Como encomendar</h2>
+  <p class="sub">Do primeiro contato até a entrega.</p>
+  <ol class="steps">
+    <li>Chame a Conffettis e conte a data e o tipo do seu evento.</li>
+    <li>Escolha os produtos e combine quantidades, sabores e valores.</li>
+    <li>Confirme o pedido e receba tudo no dia combinado.</li>
+  </ol>
+</section>
+
+<section><div class="cta">
+  <h2>Vamos planejar o seu evento?</h2>
+  <p>Mande uma mensagem e peça o seu orçamento sem compromisso.</p>
+  <a class="btn" data-cta href="https://www.instagram.com/conffettis_doces/" target="_blank" rel="noopener">Falar no WhatsApp</a>
+</div></section>
+</main>
+<footer>© Conffettis Doces. Todos os direitos reservados.</footer>
+</div>
+<script>
+// Coloque aqui o WhatsApp com DDD, só números (ex.: "85999999999"). Vazio = botões vão para o Instagram.
+var WHATSAPP="85986423767";
+document.querySelectorAll("[data-cta]").forEach(function(a){
+  if(WHATSAPP){a.href="https://wa.me/55"+WHATSAPP+"?text="+encodeURIComponent("Olá! Vim pelo site e quero fazer um orçamento.");}
+  else{a.textContent=a.textContent.replace("WhatsApp","Instagram");}
+});
+</script>
+</body>
+</html>
